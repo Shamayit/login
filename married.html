@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>How to Decide to Get Married</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 40px;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #d63384;
+            text-align: center;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        .btn {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: #d63384;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #b02a6b;
+        }
+        .result {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>How to Decide to Get Married</h1>
+
+    <p>Ask yourself these important questions:</p>
+
+    <ul>
+        <li>Do we trust and respect each other?</li>
+        <li>Can we communicate openly and honestly?</li>
+        <li>Do we share similar life goals?</li>
+        <li>Are we emotionally and financially ready?</li>
+        <li>Can we handle conflicts maturely?</li>
+    </ul>
+
+    <button class="btn" onclick="decideMarriage()">Check Readiness</button>
+
+    <p class="result" id="result"></p>
+</div>
+
+<script>
+    function decideMarriage() {
+        let answer = confirm("Are you confident and happy with your partner?");
+        
+        if (answer) {
+            document.getElementById("result").innerHTML = "You seem ready! Marriage is a thoughtful decision ❤️";
+        } else {
+            document.getElementById("result").innerHTML = "Take more time to understand yourself and your partner.";
+        }
+    }
+</script>
+
+</body>
+</html>
